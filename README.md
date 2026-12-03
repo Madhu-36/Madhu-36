@@ -36,17 +36,10 @@ identity:
   education: "B.E. in Computer Science (AI & Data Science) — East West Institute of Technology"
   leadership: "Team Lead — EW Root Coders (NASA Space Apps & Smart India Hackathon 2025)"
   metrics:
-<<<<<<< HEAD
     current_streak: "60+ Days (Active)"
     longest_streak: "60 Days"
     total_contributions: "2,399+"
     total_commits: "2,699 (2.7k+)"
-=======
-    current_streak: "60+ Days (Active)"
-    longest_streak: "60 Days"
-    total_contributions: "2,399+"
-    total_commits: "2,699 (2.7k+)"
->>>>>>> 41be4be8c4fe73e34f7b531786cc9b479febc7cb
   disciplines:
     - Artificial Intelligence & Autonomous Agents
     - Defensive & Offensive Cybersecurity (Penetration Testing)
@@ -142,8 +135,11 @@ identity:
 | :--- | :---: | :--- | :--- |
 | **🧠 [MXB (Machine eXecutive Brain) V2.0](https://github.com/Madhu-36/MXB)** | `Local AI & Agents` | Decoupled 5-stage parallel voice AI desktop executive assistant for Windows with Silero VAD, NVIDIA/Whisper ASR, draggable HUD, native 64-bit Two-Hands automation, DPAPI vault, and sub-millisecond fast-paths (109 passing tests). | `Python`, `Llama 3.1`, `Whisper`, `Ollama` |
 | **🛡️ [Adaptive-firewall-Application-using-AI](https://github.com/Madhu-36/Adaptive-firewall-Application-using-AI)** | `AI & Security` | Next-generation adaptive firewall featuring real-time anomaly detection and eBPF / XDP kernel-level rule automation (LSTM-Autoencoder + PPO RL). | `Python`, `eBPF`, `PyTorch`, `Scapy` |
-| **⚡ [DevIgnite](https://github.com/Madhu-36/DevIgnite)** | `Systems & CLI` | High-performance, cross-platform developer environment manager with a sandboxed symlink routing engine to eliminate path pollution. | `Rust`, `Systems`, `CLI Architecture` |
-| **🔍 [ASTra](https://github.com/Madhu-36/ASTra)** | `Security & AI` | Security-first, repository-local action layer for AI Developer Assistants, providing safe execution sandboxes and AST-based vulnerability scanning. | `Python`, `AST`, `Code Security` |
+| **⚡ [DevIgnite](https://github.com/Madhu-36/DevIgnite)** | `Systems & CLI` | High-performance, cross-platform developer environment manager with a sandboxed symlink routing engine to eliminate path pollution. | `Rust`, `Tauri`, `TypeScript` |
+| **🛡️ [CodeShield](https://github.com/Madhu-36/CodeShield)** | `Security & MCP` | Edge-native AI execution firewall & Model Context Protocol (MCP) safety layer with AST scanning, Merkle audit ledger, and sandboxed execution. | `Python`, `MCP`, `AST`, `Docker` |
+| **🔐 [Kavach](https://github.com/Madhu-36/Kavach)** | `AI Payments & Security` | Cryptographic micro-mandates bounding what an AI agent can spend over UPI-style payment rails with hardware-backed verification. | `Python`, `Cryptography`, `Docker` |
+| **🛠️ [DevToolKit](https://github.com/Madhu-36/DevToolKit)** | `Developer CLI` | Zero-dependency terminal toolkit with 21 utilities (JSON/YAML-free diff, `.env` checker, JWT/cron/regex tools, interactive REPL). | `Python`, `CLI`, `pytest` |
+| **📝 [reflect-open](https://github.com/Madhu-36/reflect-open)** | `Local-First Apps` | Open-source local-first, agent-friendly Markdown note-taking application. | `TypeScript`, `Markdown`, `Local-First` |
 | **📡 [Packet-way](https://github.com/Madhu-36/Packet-way)** | `Network Forensics` | Enterprise-grade network threat detection and deep packet inspection engine with raw socket traffic reconstruction. | `JavaScript`, `Node.js`, `Protocols` |
 | **🎮 [Game-Complex](https://github.com/Madhu-36/Game-Complex)** | `Game Ecosystem` | Interactive gaming storefront and 3D environment architecture featuring procedural systems and high-throughput backend services. | `Unity 6.0`, `C#`, `React`, `Django` |
 | **🌐 [Interactive 3D Portfolio](https://github.com/Madhu-36/My_Portfolio)** | `3D Graphics & Web` | Futuristic 3D portfolio with Three.js WebGL rendering, custom cursor physics, Web Audio SFX engine, and telemetry HUD ([Live Demo](https://madhu-36.github.io/My_Portfolio/)). | `React`, `Three.js`, `TypeScript`, `Tailwind` |
