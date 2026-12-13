@@ -36,9 +36,9 @@ identity:
   education: "B.E. in Computer Science (AI & Data Science) — East West Institute of Technology"
   leadership: "Team Lead — EW Root Coders (NASA Space Apps & Smart India Hackathon 2025)"
   metrics:
-    current_streak: "1+ Days (Active)"
+    current_streak: "2+ Days (Active)"
     longest_streak: "68 Days"
-    total_contributions: "2,976+"
+    total_contributions: "3,000+"
     total_commits: "2,917 (2.9k+)"
   disciplines:
     - Artificial Intelligence & Autonomous Agents
@@ -178,9 +178,9 @@ identity:
 
 | Metric | Real-World Figure | Status / Scope |
 | :--- | :---: | :--- |
-| 🔥 **Current Active Streak** | **1+ Days** | Continually Active *(Oct 3 – Oct 26)* |
+| 🔥 **Current Active Streak** | **2+ Days** | Continually Active *(Oct 3 – Oct 26)* |
 | ⚡ **Longest Streak** | **68 Days** | Personal Milestone *(Aug 28 – Oct 1)* |
-| 📈 **Total Contributions** | **2,976+** | Multi-Repository Contributions *(May 2025 – Present)* |
+| 📈 **Total Contributions** | **3,000+** | Multi-Repository Contributions *(May 2025 – Present)* |
 | 💻 **Total Git Commits** | **2,917 (2.9k+)** | Across Python, Rust, C#, TypeScript & AI Projects |
 | ⚙️ **Automation Pipeline** | **100% Automated CI** | Self-Updating Metrics & Snake Generation Workflow |
 
