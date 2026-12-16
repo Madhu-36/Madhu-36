@@ -36,10 +36,10 @@ identity:
   education: "B.E. in Computer Science (AI & Data Science) — East West Institute of Technology"
   leadership: "Team Lead — EW Root Coders (NASA Space Apps & Smart India Hackathon 2025)"
   metrics:
-    current_streak: "74+ Days (Active)"
-    longest_streak: "74 Days"
-    total_contributions: "3,050+"
-    total_commits: "2,966 (3.0k+)"
+    current_streak: "75+ Days (Active)"
+    longest_streak: "75 Days"
+    total_contributions: "3,073+"
+    total_commits: "2,989 (3.0k+)"
   disciplines:
     - Artificial Intelligence & Autonomous Agents
     - Defensive & Offensive Cybersecurity (Penetration Testing)
@@ -178,10 +178,10 @@ identity:
 
 | Metric | Real-World Figure | Status / Scope |
 | :--- | :---: | :--- |
-| 🔥 **Current Active Streak** | **74+ Days** | Continually Active *(Oct 3 – Oct 26)* |
-| ⚡ **Longest Streak** | **74 Days** | Personal Milestone *(Aug 28 – Oct 1)* |
-| 📈 **Total Contributions** | **3,050+** | Multi-Repository Contributions *(May 2025 – Present)* |
-| 💻 **Total Git Commits** | **2,966 (3.0k+)** | Across Python, Rust, C#, TypeScript & AI Projects |
+| 🔥 **Current Active Streak** | **75+ Days** | Continually Active *(Oct 3 – Oct 26)* |
+| ⚡ **Longest Streak** | **75 Days** | Personal Milestone *(Aug 28 – Oct 1)* |
+| 📈 **Total Contributions** | **3,073+** | Multi-Repository Contributions *(May 2025 – Present)* |
+| 💻 **Total Git Commits** | **2,989 (3.0k+)** | Across Python, Rust, C#, TypeScript & AI Projects |
 | ⚙️ **Automation Pipeline** | **100% Automated CI** | Self-Updating Metrics & Snake Generation Workflow |
 
 <br/>
