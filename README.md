@@ -38,8 +38,8 @@ identity:
   metrics:
     current_streak: "81+ Days (Active)"
     longest_streak: "81 Days"
-    total_contributions: "3,178+"
-    total_commits: "3,095 (3.1k+)"
+    total_contributions: "3,179+"
+    total_commits: "3,143 (3.1k+)"
   disciplines:
     - Artificial Intelligence & Autonomous Agents
     - Defensive & Offensive Cybersecurity (Penetration Testing)
@@ -180,8 +180,8 @@ identity:
 | :--- | :---: | :--- |
 | 🔥 **Current Active Streak** | **81+ Days** | Continually Active *(Oct 3 – Oct 26)* |
 | ⚡ **Longest Streak** | **81 Days** | Personal Milestone *(Aug 28 – Oct 1)* |
-| 📈 **Total Contributions** | **3,178+** | Multi-Repository Contributions *(May 2025 – Present)* |
-| 💻 **Total Git Commits** | **3,095 (3.1k+)** | Across Python, Rust, C#, TypeScript & AI Projects |
+| 📈 **Total Contributions** | **3,179+** | Multi-Repository Contributions *(May 2025 – Present)* |
+| 💻 **Total Git Commits** | **3,143 (3.1k+)** | Across Python, Rust, C#, TypeScript & AI Projects |
 | ⚙️ **Automation Pipeline** | **100% Automated CI** | Self-Updating Metrics & Snake Generation Workflow |
 
 <br/>
